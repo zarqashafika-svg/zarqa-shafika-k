@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kegiatan Keseharianku</title>
+
+  <!-- Google Font Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #e3f2fd, #e1f5fe);
+      color: #1565c0;
+    }
+
+    header {
+      background: linear-gradient(90deg, #90caf9, #b3e5fc);
+      padding: 20px;
+      text-align: center;
+      color: white;
+      font-size: 26px;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 12px;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #0d47a1;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.96);
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #1976d2;
+    }
+
+    /* Kotak untuk cerita pagi/siang/malam */
+    #pagi, #siang, #malam {
+      margin-top: 20px;
+      padding: 15px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 20px;
+      background: linear-gradient(to right, #64b5f6, #4fc3f7);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #42a5f5, #29b6f6);
+    }
+
+    footer {
+      background: #90caf9;
+      color: white;
+      text-align: center;
+      padding: 16px;
+      font-size: 14px;
+      box-shadow: 0 -4px 8px rgba(0,0,0,0.05);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+      }
+
+      header {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header data-aos="fade-down">
+    <h1>Kegiatan Keseharianku</h1>
+  </header>
+
+  <div class="container">
+    <h2 data-aos="fade-up">Cerita Tentang Keseharianku Dari Pagi Sampai Malam</h2>
+    
+    <!-- Tombol dan area cerita -->
+    <button onclick="pagi()">Tampilkan Cerita Pagi</button>
+    <div id="pagi"></div>
+
+    <button onclick="siang()">Tampilkan Cerita Siang</button>
+    <div id="siang"></div>
+
+    <button onclick="malam()">Tampilkan Cerita Malam</button>
+    <div id="malam"></div>
+  </div>
+
+  <script>
+    var selamat = confirm("안녕, selamat datang di cerita keseharianku");
+  </script>
+  <script src="pagi.js"></script>
+  <script src="siang.js"></script>
+  <script src="malam.js"></script>
+    
+  <footer>
+    &copy; 2025 Cerita Keseharianku
+  </footer>
+
+</body>
+</html>
